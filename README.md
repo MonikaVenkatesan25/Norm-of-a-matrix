@@ -52,7 +52,7 @@ print(norm_of_matrix)
 ### 1-Norm of a Matrix
 
 <img width="1164" height="694" alt="image" src="https://github.com/user-attachments/assets/87c03c3e-b7cf-46bd-985e-0233e95d9191" />
-### 2-Norm of a Matrix
+## 2-Norm of a Matrix
 <img width="1152" height="702" alt="image" src="https://github.com/user-attachments/assets/162ff1ae-8c61-4e37-80b8-9c581f24515f" />
 
 
