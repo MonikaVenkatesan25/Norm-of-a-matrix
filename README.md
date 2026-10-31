@@ -10,40 +10,55 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 	3. Print the norm of the matrix in two decimal places.
 ## Program:
 ```Python
-# Register No:
-# Developed By:
+# Register No: 212225100028
+# Developed By: Monika V 
 # 1-Norm of a Matrix
 
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,1)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
 
 
 # 2-Norm of a Matrix
 
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,2)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
 
 
 # Infinity Norm of a Matrix
 
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,np.inf)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
 
 
 
 ```
 ## Output:
-### 1-Norm of a Matrix
-<br>
-<br>
-<br>
 
+### 1-Norm of a Matrix
+
+<img width="1164" height="694" alt="image" src="https://github.com/user-attachments/assets/87c03c3e-b7cf-46bd-985e-0233e95d9191" />
 ### 2-Norm of a Matrix
-<br>
-<br>
-<br>
+<img width="1152" height="702" alt="image" src="https://github.com/user-attachments/assets/162ff1ae-8c61-4e37-80b8-9c581f24515f" />
+
 
 ### Infinity Norm of a Matrix
-<br>
-<br>
-<br>
+<img width="1146" height="658" alt="image" src="https://github.com/user-attachments/assets/ed2191db-8138-43b9-963a-94c0eac449f1" />
+
 
 ## Result
 Thus the program for 1-norm, 2-norm and Infinity norm of a matrix are written and verified.
