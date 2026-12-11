@@ -5,21 +5,23 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 1.	Hardware – PCs
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-# 1.Start the algorithm.
-# 2.Set OPENBLAS_NUM_THREADS to "1" to limit BLAS threads.
-# 3.Import numpy as np.
-# 4.Read input expression from standard input using input().
-# 5.Evaluate the input and convert it into NumPy array mat.
-# 6.Compute the 1-norm of mat using np.linalg.norm(mat, 1).
-# 7.Format the 1-norm to two decimal places and print it.
-# 8.Read input expression for the 2-norm and convert to NumPy array mat.
-# 9.Compute the 2-norm of mat using np.linalg.norm(mat, 2).
-# 10.Format the 2-norm to two decimal places and print it.
-# 11.Read input expression for the infinity norm and convert to NumPy array mat.
-# 12.Compute the infinity norm of mat using np.linalg.norm(mat, np.inf).
-# 13.Format the infinity norm to two decimal places and print it.
-# 14.Verify all norm values are displayed to two decimal places.
-# 15.Stop the algorithm.
+```
+ 1.Start the algorithm.
+ 2.Set OPENBLAS_NUM_THREADS to "1" to limit BLAS threads.
+ 3.Import numpy as np.
+ 4.Read input expression from standard input using input().
+ 5.Evaluate the input and convert it into NumPy array mat.
+ 6.Compute the 1-norm of mat using np.linalg.norm(mat, 1).
+ 7.Format the 1-norm to two decimal places and print it.
+ 8.Read input expression for the 2-norm and convert to NumPy array mat.
+ 9.Compute the 2-norm of mat using np.linalg.norm(mat, 2).
+ 10.Format the 2-norm to two decimal places and print it.
+ 11.Read input expression for the infinity norm and convert to NumPy array mat.
+ 12.Compute the infinity norm of mat using np.linalg.norm(mat, np.inf).
+ 13.Format the infinity norm to two decimal places and print it.
+ 14.Verify all norm values are displayed to two decimal places.
+ 15.Stop the algorithm.
+```
 ## Program:
 ```Python
 # Register No: 212225100028
